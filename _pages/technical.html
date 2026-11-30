@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Technical Projects"
+title: "Machine Intelligence"
 permalink: /technical/
-description: "Technical projects in AI: refreshers on core algorithms, paper reimplementations and experiments, each with code and a README."
+description: "Research on machine intelligence and cognitive architectures that let AI systems learn, represent, retrieve and generate knowledge from experience."
 nav: false
 ---
 <link rel="stylesheet" href="{{ '/assets/css/home-blocks.css' | relative_url }}">
@@ -12,17 +12,20 @@ nav: false
   <nav class="rq-crumbs" aria-label="Research areas">
     <a href="{{ '/' | relative_url }}">← Home</a>
     <span class="rq-switch">
-      <a href="{{ '/questions/cognition/' | relative_url }}">01 · Cognition</a>
-      <a href="{{ '/questions/behavior/' | relative_url }}">02 · Behavior</a>
-      <a href="{{ '/technical/' | relative_url }}" aria-current="page">03 · Technical</a>
+      <a href="{{ '/technical/' | relative_url }}" aria-current="page">01 · Machine Intelligence</a>
+      <a href="{{ '/questions/cognition/' | relative_url }}">02 · Cognition</a>
+      <a href="{{ '/questions/behavior/' | relative_url }}">03 · Behavior</a>
     </span>
   </nav>
-  <p class="rq-kicker">03 · Technical work</p>
+  <p class="rq-kicker">01 · Machine Intelligence</p>
   <h1>Technical projects</h1>
   <p class="rq-lede">
-    Hands-on work on how AI systems learn, represent and reason. I rebuild core algorithms from scratch,
-    reimplement research papers, and run my own experiments. Open a group to see its projects; each one links
-    to its code and README.
+    Here you will find my research on developing machine intelligence and cognitive architectures that enable AI systems
+    to learn, represent, retrieve, and generate knowledge from experience instead of relying primarily on large-scale
+    data exposure. Specifically, I investigate how machines can extract and compress salient features into reusable
+    schemas, use them to recognize and reason about unfamiliar problems, and combine or transform existing knowledge to
+    generate novel concepts and support continual learning. Everything you find on this page is more or less aligned
+    with this goal. Cheers.
   </p>
   {% for group in site.data.technical_projects %}
   {% assign n = group.projects | size %}
@@ -60,8 +63,8 @@ nav: false
   </details>
   {% endfor %}
   <div class="rq-next">
-    <a href="{{ '/questions/behavior/' | relative_url }}">← Previous: Behavior</a>
-    <a href="{{ '/' | relative_url }}">Back to home →</a>
+    <a href="{{ '/' | relative_url }}">← Back to home</a>
+    <a href="{{ '/questions/cognition/' | relative_url }}">Next: Cognition →</a>
   </div>
 </div>
 <script src="{{ '/assets/js/guiding-stages.js' | relative_url }}"></script>
