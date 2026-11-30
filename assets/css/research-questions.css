@@ -16,6 +16,7 @@ html:has(.rq-band) { overflow-x: clip; }
 
 .rq-kicker { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--global-theme-color); margin: 0 0 0.6rem; }
 .rq h1 { font-size: 2rem; font-weight: 500; line-height: 1.25; margin: 0 0 1.1rem; letter-spacing: -0.01em; }
+.rq-sub { font-size: 1.06rem; font-weight: 500; line-height: 1.5; color: var(--global-text-color-light); margin: -0.5rem 0 1.2rem; }
 .rq-lede { font-size: 1.06rem; line-height: 1.7; margin: 0 0 0.8rem; }
 .rq-fields { font-size: 0.9rem; color: var(--global-text-color-light); margin: 0; }
 
