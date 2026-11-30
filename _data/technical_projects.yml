@@ -1,7 +1,7 @@
 # Technical projects shown on /technical/.
 # Add a project by adding an entry under its group's `projects` list.
 # Fields: label (small kicker, optional), name, description (one sentence), tags, url (repo or README folder).
-# Add an optional `preview` (paper, paper_url, image, image_alt, points, results) to turn a project into its own dropdown.
+# Add an optional `preview` (paper, paper_url, image, image_alt, image_caption, points, results) to turn a project into its own dropdown.
 
 - id: refresher
   title: Refresher
@@ -56,16 +56,16 @@
   title: Paper implementations
   description: Research papers I reimplement from scratch, to understand them in depth and check whether their results hold.
   projects:
-    - label: Nature Communications · 2016
-      name: Feedback alignment
+    - name: Feedback alignment
       description: Can a network learn without backprop's exact backward weights? A reimplementation in which errors travel back through fixed random weights instead.
       tags: [PyTorch, learning rules, spiking networks]
       url: https://github.com/Prodholly/feedback-alignment-from-scratch
       preview:
         paper: "Lillicrap, T. P., Cownden, D., Tweed, D. B., & Akerman, C. J. (2016). Random synaptic feedback weights support error backpropagation for deep learning."
         paper_url: https://doi.org/10.1038/ncomms13276
-        image: /assets/img/technical/feedback-alignment-mnist.png
-        image_alt: "Test error on MNIST over training for shallow learning (8.8%), backprop (2.2%) and feedback alignment (2.1%), 5 seeds."
+        image: /assets/img/technical/feedback-alignment-angle.png
+        image_alt: "Angle between the forward weights and the transposed feedback weights during training. The whole matrix falls from 90 degrees to about 41 degrees."
+        image_caption: "Why it works: on the quadratic task, the angle between the forward weights and the fixed random feedback falls from 90° to about 41° (blue, 10 seeds). Thin lines are single neurons from one seed."
         points:
           - title: What I built
             text: Six experiments from the main paper in CPU-only PyTorch, with every learning rule written by hand and checked by 35 tests.

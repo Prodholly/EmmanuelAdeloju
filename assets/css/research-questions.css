@@ -95,6 +95,8 @@ html[data-theme="dark"] .paper-btn:not(.paper-btn--ghost):hover { background: #f
 .tp-proj[open] .tp-toggle::after { transform: rotate(90deg); }
 .tp-preview { margin-top: 1rem; }
 .tp-preview img { display: block; width: 100%; height: auto; border: 1px solid var(--global-divider-color); border-radius: 10px; }
+.tp-preview img { max-width: 540px; margin: 0 auto; background: #fff; padding: 8px; }
+.tp-item .tp-cap { max-width: 540px; margin: 0.5rem auto 0; font-size: 0.84rem; color: var(--global-text-color-light); }
 .tp-points { margin: 1rem 0 0; }
 .tp-points dt { font-size: 0.93rem; font-weight: 600; }
 .tp-points dd { font-size: 0.93rem; line-height: 1.55; margin: 0 0 0.7rem; }

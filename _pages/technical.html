@@ -54,7 +54,7 @@ nav: false
               <span class="tp-toggle" aria-hidden="true">Preview</span>
             </summary>
             <div class="tp-preview">
-              {% if p.preview.image %}<a href="{{ p.url }}" target="_blank" rel="noopener"><img src="{{ p.preview.image | relative_url }}" alt="{{ p.preview.image_alt }}" loading="lazy"></a>{% endif %}
+              {% if p.preview.image %}<a href="{{ p.url }}" target="_blank" rel="noopener"><img src="{{ p.preview.image | relative_url }}" alt="{{ p.preview.image_alt }}" loading="lazy"></a>{% if p.preview.image_caption %}<p class="tp-cap">{{ p.preview.image_caption }}</p>{% endif %}{% endif %}
               <dl class="tp-points">
                 {% for pt in p.preview.points %}<div><dt>{{ pt.title }}</dt><dd>{{ pt.text }}</dd></div>{% endfor %}
               </dl>
