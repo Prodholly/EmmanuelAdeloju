@@ -1,6 +1,7 @@
 # Technical projects shown on /technical/.
 # Add a project by adding an entry under its group's `projects` list.
 # Fields: label (small kicker, optional), name, description (one sentence), tags, url (repo or README folder).
+# Add an optional `preview` (paper, paper_url, image, image_alt, points, results) to turn a project into its own dropdown.
 
 - id: refresher
   title: Refresher
@@ -54,7 +55,31 @@
 - id: papers
   title: Paper implementations
   description: Research papers I reimplement from scratch, to understand them in depth and check whether their results hold.
-  projects: []
+  projects:
+    - label: Nature Communications · 2016
+      name: Feedback alignment
+      description: Can a network learn without backprop's exact backward weights? A reimplementation in which errors travel back through fixed random weights instead.
+      tags: [PyTorch, learning rules, spiking networks]
+      url: https://github.com/Prodholly/feedback-alignment-from-scratch
+      preview:
+        paper: "Lillicrap, T. P., Cownden, D., Tweed, D. B., & Akerman, C. J. (2016). Random synaptic feedback weights support error backpropagation for deep learning."
+        paper_url: https://doi.org/10.1038/ncomms13276
+        image: /assets/img/technical/feedback-alignment-mnist.png
+        image_alt: "Test error on MNIST over training for shallow learning (8.8%), backprop (2.2%) and feedback alignment (2.1%), 5 seeds."
+        points:
+          - title: What I built
+            text: Six experiments from the main paper in CPU-only PyTorch, with every learning rule written by hand and checked by 35 tests.
+          - title: What held up
+            text: On MNIST, feedback alignment reaches 2.1% test error against 2.2% for backprop (5 seeds). It still works with half of the output and feedback weights removed.
+          - title: What did not match
+            text: On the deep regression task, 8 of 20 feedback alignment runs got below 0.001 error and the other 12 stalled, while the paper reports that it matches backprop. I tested five explanations and none closed the gap.
+        results:
+          - [Linear task, Reproduced]
+          - [MNIST, "Reproduced, with a larger alignment angle"]
+          - [MNIST with half the weights removed, Reproduced]
+          - [Deep nonlinear task, Partly reproduced]
+          - [Quadratic task (why it works), Reproduced]
+          - [Spiking network, "Close: 2.09% against 1.8% in the paper (1 seed)"]
 
 - id: experiments
   title: Experiments
