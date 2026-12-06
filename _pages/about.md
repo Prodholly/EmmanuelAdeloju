@@ -51,7 +51,11 @@ latest_posts:
 
 I am a fourth-year PhD candidate (All But Dissertation) in Learning, Literacies, and Technologies at Arizona State University, co-advised by [Michelle Jordan](https://search.asu.edu/profile/1623910){:target="_blank" rel="noopener"} and [Punya Mishra](https://punyamishra.com/){:target="_blank" rel="noopener"}.
 
-As a learning and research scientist, I study the cognitive and behavioral processes involved in how humans and AI generate scientific knowledge (data sensemaking) from multimodal data. My research also involves studying human-AI interaction within K12 and Higher Ed context. In addition, I study how people learn science and have done a lot of work with K12 students and teachers. Please, explore further how I study these below:
+As a learning and research scientist, I study the cognitive and behavioral processes involved in how humans and AI interact. Specifically, I study (1) how humans and AI engage in data sensemaking and generate scientific knowledge (data sensemaking) from multimodal data; (2) how people learn with, create with and risks associated with using AI; (3) machine cognition and intelligence.
+
+**Note:** I am on the job market for faculty (Assistant Professor) and industry roles (Research Scientist/Applied Researcher) in the areas above.
+
+Please, explore further what I study below:
 
 {% include guiding_questions.liquid %}
 

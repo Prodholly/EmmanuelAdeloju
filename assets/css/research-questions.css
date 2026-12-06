@@ -108,3 +108,13 @@ html[data-theme="dark"] .paper-btn:not(.paper-btn--ghost):hover { background: #f
   .tp-proj > summary { padding-right: 0; }
   .tp-toggle { position: static; transform: none; display: inline-block; margin-top: 0.5rem; }
 }
+
+/* selected work (publications) */
+.rq-pubs { list-style: none; padding: 0; margin: 0; }
+.rq-pub { padding: 1rem 0; border-bottom: 1px solid var(--global-divider-color); }
+.rq-pub:first-child { padding-top: 0.2rem; }
+.rq-pub:last-child { border-bottom: 0; }
+.rq-pub h3 { font-size: 1.02rem; font-weight: 600; line-height: 1.4; margin: 0 0 0.35rem; }
+.rq-cite { font-size: 0.9rem; line-height: 1.6; color: var(--global-text-color-light); margin: 0 0 0.6rem; }
+.rq-cite b { color: var(--global-text-color); font-weight: 600; }
+.rq-pub .rq-links { margin-top: 0.2rem; }

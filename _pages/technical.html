@@ -12,12 +12,12 @@ nav: false
   <nav class="rq-crumbs" aria-label="Research areas">
     <a href="{{ '/' | relative_url }}">← Home</a>
     <span class="rq-switch">
-      <a href="{{ '/technical/' | relative_url }}" aria-current="page">01 · Machine Intelligence</a>
+      <a href="{{ '/questions/behavior/' | relative_url }}">01 · Behavior</a>
       <a href="{{ '/questions/cognition/' | relative_url }}">02 · Cognition</a>
-      <a href="{{ '/questions/behavior/' | relative_url }}">03 · Behavior</a>
+      <a href="{{ '/technical/' | relative_url }}" aria-current="page">03 · Machine Intelligence</a>
     </span>
   </nav>
-  <p class="rq-kicker">Research area 01</p>
+  <p class="rq-kicker">Research area 03</p>
   <h1>Machine Intelligence</h1>
   <p class="rq-sub">My technical projects in three parts: refreshers on core AI algorithms, implementations of research papers, and my own experiments.</p>
   <p class="rq-lede">
@@ -98,8 +98,8 @@ nav: false
   </details>
   {% endfor %}
   <div class="rq-next">
-    <a href="{{ '/' | relative_url }}">← Back to home</a>
-    <a href="{{ '/questions/cognition/' | relative_url }}">Next: Cognition →</a>
+    <a href="{{ '/questions/cognition/' | relative_url }}">← Previous: Cognition</a>
+    <a href="{{ '/' | relative_url }}">Back to home →</a>
   </div>
 </div>
 <script src="{{ '/assets/js/guiding-stages.js' | relative_url }}"></script>
