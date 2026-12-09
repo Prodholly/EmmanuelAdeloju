@@ -2,47 +2,9 @@
 layout: page
 title: research
 permalink: /research/
-description: Human-AI interaction, data science education, and the risks of generative AI for young people.
+description: The throughline of my research is how we build scientific knowledge. I study it in three ways.
 nav: true
 nav_order: 1
-# Theme groups, in display order. Each project in _research/ sets `research_theme` to one of these.
-# A group heading is only shown when that group has more than one project.
-research_groups:
-  - Human-AI Data Sensemaking
-  - AI Policy & Socio-emotional Risk
-  - Tools & Artifacts
 ---
 
-{% include research/styles.liquid %}
-
-<p class="rp-intro">
-  A question that guides the direction of my research: <strong>How does human-AI interaction/collaboration during
-  data sensemaking shape how learners develop scientific knowledge?</strong>
-</p>
-
-{% for group in page.research_groups %}
-  {% assign projects = site.research | where: "research_theme", group | sort: "date" | reverse %}
-  {% if projects.size > 0 %}
-    {% if projects.size > 1 %}<h2 class="rp-group-heading">{{ group }}</h2>{% endif %}
-    {% for p in projects %}
-      <article class="rp-card">
-        {% if p.teaser %}
-          {% if p.teaser.src contains '://' %}{% assign thumb = p.teaser.src %}{% else %}{% assign thumb = p.url | append: p.teaser.src | relative_url %}{% endif %}
-          <div class="rp-card-thumb"><img src="{{ thumb }}" alt="" loading="lazy"></div>
-        {% endif %}
-        <div class="rp-card-body">
-          <span class="rp-badge rp-badge--{{ p.status | slugify }}">{{ p.status }}</span>
-          <span class="rp-card-meta">&nbsp;{{ p.date | date: "%Y" }}</span>
-          <h3 class="rp-card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h3>
-          <p class="rp-card-desc">{{ p.description }}</p>
-          {% comment %} No PDF link on cards: visitors should land on the project page, which carries the Paper button. {% endcomment %}
-          {% if p.links.code %}
-            <div class="rp-card-links">
-              <a href="{{ p.links.code }}" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Code</a>
-            </div>
-          {% endif %}
-        </div>
-      </article>
-    {% endfor %}
-  {% endif %}
-{% endfor %}
+{% include guiding_questions.liquid %}

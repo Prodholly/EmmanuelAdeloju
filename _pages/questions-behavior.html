@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Behavior"
-permalink: /questions/behavior/
+permalink: /research/behavior/
 description: "How does collaborating with AI shape the knowledge people build from data? Human-AI collaboration, GenAI in K12 and higher education, and science teaching and learning."
 nav: false
 ---
@@ -10,11 +10,11 @@ nav: false
 <div class="rq-band" data-scene="build"><canvas aria-hidden="true"></canvas></div>
 <div class="rq">
   <nav class="rq-crumbs" aria-label="Research areas">
-    <a href="{{ '/' | relative_url }}">← Home</a>
+    <a href="{{ '/research/' | relative_url }}">← Research</a>
     <span class="rq-switch">
-      <a href="{{ '/questions/behavior/' | relative_url }}" aria-current="page">01 · Behavior</a>
-      <a href="{{ '/questions/cognition/' | relative_url }}">02 · Cognition</a>
-      <a href="{{ '/technical/' | relative_url }}">03 · Machine Intelligence</a>
+      <a href="{{ '/research/behavior/' | relative_url }}" aria-current="page">01 · Behavior</a>
+      <a href="{{ '/research/cognition/' | relative_url }}">02 · Cognition</a>
+      <a href="{{ '/research/machine-intelligence/' | relative_url }}">03 · Machine Intelligence</a>
     </span>
   </nav>
 
@@ -28,23 +28,115 @@ nav: false
   </p>
 
   <h2>Dissertation research</h2>
-  <article class="rq-paper">
-    <p class="rq-paper-tag">Preprint · 2026</p>
-    <h3>A Theoretical Model for Teacher Knowledge Development in AI-Supported Data Science Instruction</h3>
-    <p class="rq-meta">Emmanuel Adeloju</p>
-    <p>
-      My dissertation follows two high school science teachers through a 12-hour professional development program in
-      three phases: they learn to analyze data with an AI assistant, design lessons that use it, and teach those
-      lessons. Using TPACK and reflective practice as lenses, it traces how their knowledge develops from one phase
-      to the next. This paper sets out the model and study design.
-    </p>
-    <div class="rq-links">
-      <a class="paper-btn" href="{{ '/research/teacher-knowledge-model/adeloju-2026-teacher-knowledge-model.pdf' | relative_url }}" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
-        Paper
-      </a>
-    </div>
-  </article>
+  <div class="rq-projects">
+    <details class="rq-proj rq-diss">
+      <summary>
+        <span class="rq-proj-tag">Ongoing dissertation research · 2025 to present</span>
+        <span class="rq-proj-title">A Theoretical Model for Teacher Knowledge Development in AI-Supported Data Science Instruction</span>
+        <span class="rq-proj-authors"><b>Emmanuel Adeloju</b></span>
+        <span class="rq-proj-sub">How science teachers build the knowledge to work with LLM-based tools, from learning with them to designing lessons and teaching in their classrooms.</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>
+      My dissertation examines how in-service high school science teachers build the knowledge to work with LLM-based
+      tools as they learn to analyze data with them, design lessons around them, and teach those lessons in their own
+      classrooms. Through a comparative case study of a 12-hour, three-phase professional development program
+      (Teacher-as-Learner, Teacher-as-Designer, Teacher-as-Implementer), I trace how teachers operate these tools,
+      appraise their outputs, and turn what they learn into instructional decisions, using TPACK and Sch&ouml;n's
+      reflective practice as lenses. The work addresses a gap: teacher knowledge for AI-supported data instruction is
+      widely seen as important, yet little is known about how it develops as teachers move from learning to designing
+      to classroom enactment.
+        </p>
+        <h4>Key contributions</h4>
+        <ul class="rq-bullets">
+          <li>A three-phase professional learning model (learn, design, implement) that makes the development of teachers' knowledge for AI-supported data work visible and traceable.</li>
+          <li>A framework for how reflection-in-action, reflection-on-action and reflection-for-action connect to knowledge development and pedagogical decisions across sustained professional learning.</li>
+          <li>Design principles for developing AI-supported data sensemaking.</li>
+        </ul>
+        <p class="rq-impact"><b>Impact:</b> The work shows how professionals build the knowledge to use LLM-based tools well in their own practice, informing the design of AI-focused professional learning and of tools that support people in appraising and adapting AI outputs rather than simply accepting them.</p>
+        <p class="rq-methods"><b>Technologies/Methods:</b> comparative case study, interaction analysis, thematic analysis, TPACK coding, cross-case comparison, MAXQDA</p>
+        <div class="rq-links">
+          <a class="paper-btn" href="{{ '/research/teacher-knowledge-model/adeloju-2026-teacher-knowledge-model.pdf' | relative_url }}" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>
+            Paper
+          </a>
+          <span class="rq-btn-note">Preprint, 2026: the model and study design</span>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <h2>Selected Ongoing research</h2>
+  <div class="rq-projects">
+    <details class="rq-proj">
+      <summary>
+        <span class="rq-proj-tag">In progress · Documentation audit</span>
+        <span class="rq-proj-title">Auditing LLM Developer Documentation for K&ndash;12 Safety and Learning Support</span>
+        <span class="rq-proj-authors"><b>Emmanuel Adeloju</b>, Yu Ye, Crystal Yaxin Wang</span>
+        <span class="rq-proj-sub">How major LLM developers' model cards, system cards and technical reports account for K&ndash;12 learners, from 2022 to today.</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>
+          As large language models reach millions of students through consumer products, tutoring platforms and
+          school-facing tools, we ask how their developers account for K&ndash;12 learners in how these systems are
+          designed, evaluated and deployed. We are systematically auditing the model cards, system cards and technical
+          reports that major developers have published since 2022, scoring them on indicators of safety and learning
+          support drawn from established K&ndash;12 AI frameworks. Our results will be shared
+          in a journal article and a public interactive dashboard.
+        </p>
+        <span class="tp-tags"><span>AI audit</span><span>model cards</span><span>K&ndash;12 AI safety</span><span>transparency</span></span>
+      </div>
+    </details>
+    <details class="rq-proj">
+      <summary>
+        <span class="rq-proj-tag">Ongoing</span>
+        <span class="rq-proj-title">From AI Guidance to Design: Uncovering Socioemotional Risks in Generative AI Systems for Education</span>
+        <span class="rq-proj-authors"><b>Emmanuel Adeloju</b>, Lindsey McCaleb, Rebekah Jongewaard, Nicole Oster, Punya Mishra</span>
+        <span class="rq-proj-sub">How 48 AI guidance documents address socioemotional risks for students, and what their blind spots mean for GenAI design.</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>
+          Generative AI safety research has largely focused on model outputs, such as bias, misinformation, and hallucinations, overlooking risks that emerge from how children interact with AI systems and how these interactions shape their social-emotional experiences. Using a social-emotional learning framework, we conducted a qualitative content analysis of 48 AI guidance documents from U.S. states and territories, international organizations, and other countries. Preliminary findings reveal uneven attention to risks: developmental vulnerability and engineered manipulation appear in 87% of documents, while emotional attachment and parasocial relationships appear in only 12%. These findings highlight a critical gap in K–12 AI safety guidance: the social-emotional risks arising from human–AI interaction remain substantially underrepresented.
+        </p>
+        <span class="tp-tags"><span>socioemotional risk</span><span>AI policy</span><span>content analysis</span><span>interaction design</span></span>
+      </div>
+    </details>
+    <details class="rq-proj">
+      <summary>
+        <span class="rq-proj-tag">Ongoing</span>
+        <span class="rq-proj-title">Beyond Human Creativity: Examining Human–AI Co-Creation in Educational Design</span>
+        <span class="rq-proj-authors"><b>Emmanuel Adeloju</b>, Punya Mishra, Lindsey McCaleb, Nicole Oster</span>
+        <span class="rq-proj-sub">What creative agency looks like when GenAI takes part in designing learning environments.</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>Designing learning environments that support creative solutions to educational problems is a persistent challenge, one made more urgent and complex by the widespread use of generative AI (GenAI) tools in teaching and learning. When GenAI actively participates in the design process, what does creative agency look like? We ask: (1) How did students experience and navigate creative agency when working alongside GenAI? (2) How did GenAI shape the creative processes and products generated by students? (3) How do the 5 A’s shift with AI, and where do they fall short?</p>
+        <span class="tp-tags"><span>creative agency</span><span>human&ndash;AI co-creation</span><span>educational design</span><span>generative AI</span></span>
+      </div>
+    </details>
+    <details class="rq-proj">
+      <summary>
+        <span class="rq-proj-tag">Ongoing</span>
+        <span class="rq-proj-title">More Than a Tool: University Students&rsquo; Relationships with Generative AI</span>
+        <span class="rq-proj-authors">Nicole Oster, Rebekah Jongewaard, Lindsey McCaleb, <b>Emmanuel Adeloju</b>, Punya Mishra</span>
+        <span class="rq-proj-sub">How university students relate to GenAI as more than a tool, and what that means for their engagement and wellbeing.</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>
+          Educational research on generative AI has mostly asked how it can make teaching and studying more efficient.
+          Yet GenAI converses, adapts to each user and can feel like a social partner rather than an instrument, raising
+          questions about learning and wellbeing that tool-focused studies overlook. We examine how university students
+          perceive and use GenAI and the range of affective experiences they report, including how those experiences
+          shape their academic engagement, social interactions and sense of wellbeing.
+        </p>
+        <span class="tp-tags"><span>student&ndash;AI relationships</span><span>affective experience</span><span>wellbeing</span><span>higher education</span></span>
+      </div>
+    </details>
+  </div>
 
   <h2>Selected work</h2>
   <ul class="rq-pubs">
@@ -69,7 +161,14 @@ nav: false
       <p class="rq-cite"><b>Adeloju, E.</b>, McCaleb, L., Jongewaard, R., Oster, N., &amp; Mishra, P. (2026). Socio-Emotional Learning in AI K-12 Guidance and Policy Documents: A Gap Analysis. In S. D. Craig, T. Arner, &amp; D. S. McNamara (Eds.), <i>Proceedings of the Learning Engineering Research Network Convening (LERN 2026): From Insights to Implementation, Learning Engineering in Action</i>. LERN Convention Proceedings.</p>
       <div class="rq-links"><a class="paper-btn paper-btn--ghost" href="https://doi.org/10.59668/2551.25384" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg> DOI</a></div>
     </li>
+    <li class="rq-pub">
+      <p class="rq-paper-tag">Conference presentation · CVPR 2026</p>
+      <h3>From AI Guidance to Design: Uncovering Socioemotional Risks in Generative AI Systems for Education</h3>
+      <p class="rq-cite"><b>Adeloju, E.</b>, McCaleb, L., Jongewaard, R., Oster, N., &amp; Mishra, P. (2026). From AI Guidance to Design: Uncovering Socioemotional Risks in Generative AI Systems for Education [Conference presentation, work in progress]. <i>Humans of Generative AI Workshop at CVPR 2026</i>, Denver, CO, United States.</p>
+      <div class="rq-links"><a class="paper-btn paper-btn--ghost" href="https://humansofgenerativeai.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1"/><path d="M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1"/></svg> Workshop</a></div>
+    </li>
   </ul>
+  <p class="rq-scholar">See my <a href="https://scholar.google.com/citations?user=nxcqT2QAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> for all my publications.</p>
 
   <h2>Related tool</h2>
   <article class="rq-paper">
@@ -92,8 +191,8 @@ nav: false
   </article>
 
   <div class="rq-next">
-    <a href="{{ '/' | relative_url }}">← Back to home</a>
-    <a href="{{ '/questions/cognition/' | relative_url }}">Next: Cognition →</a>
+    <a href="{{ '/research/' | relative_url }}">← Back to research</a>
+    <a href="{{ '/research/cognition/' | relative_url }}">Next: Cognition →</a>
   </div>
 </div>
 <script src="{{ '/assets/js/guiding-stages.js' | relative_url }}"></script>

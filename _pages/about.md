@@ -39,6 +39,15 @@ latest_posts:
   @media (max-width: 575px) {
     .profile { width: 100% !important; float: none !important; margin: 0 0 1rem !important; }
   }
+  /* research-area links in the intro paragraph */
+  a.hp-area {
+    font-weight: 600;
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+    cursor: pointer;
+    transition: text-decoration-color 0.15s ease;
+  }
+  a.hp-area:hover, a.hp-area:focus-visible { text-decoration-style: solid; }
   .hp-snapshot {
     font-size: 1.3rem;
     font-weight: 600;
@@ -51,7 +60,7 @@ latest_posts:
 
 I am a fourth-year PhD candidate (All But Dissertation) in Learning, Literacies, and Technologies at Arizona State University, co-advised by [Michelle Jordan](https://search.asu.edu/profile/1623910){:target="_blank" rel="noopener"} and [Punya Mishra](https://punyamishra.com/){:target="_blank" rel="noopener"}.
 
-As a learning and research scientist, I study the cognitive and behavioral processes involved in how humans and AI interact. Specifically, I study (1) how humans and AI engage in data sensemaking and generate scientific knowledge (data sensemaking) from multimodal data; (2) how people learn with, create with and risks associated with using AI; (3) machine cognition and intelligence.
+As a learning and research scientist, I study the cognitive and behavioral processes involved in how humans and AI interact and develop knowledge. The throughline of my research is how we build scientific knowledge and I study this in 3 ways: (1) [Behavioral]({{ '/research/behavior/' | relative_url }}){:.hp-area}: how humans and AI engage in data sensemaking and generate scientific knowledge from multimodal data (data sensemaking); (2) [Cognition]({{ '/research/cognition/' | relative_url }}){:.hp-area}: cognitive process involved in how humans build scientific knowledge using computational methods; (3) [Machine intelligence]({{ '/research/machine-intelligence/' | relative_url }}){:.hp-area}: I transfer knowledge of how humans build knowledge to understand how AI can learn more efficiently.
 
 **Note:** I am on the job market for faculty (Assistant Professor) and industry roles (Research Scientist/Applied Researcher) in the areas above.
 

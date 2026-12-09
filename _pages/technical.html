@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Machine Intelligence"
-permalink: /technical/
+permalink: /research/machine-intelligence/
 description: "Research on machine intelligence and cognitive architectures that let AI systems learn, represent, retrieve and generate knowledge from experience."
 nav: false
 ---
@@ -10,11 +10,11 @@ nav: false
 <div class="rq-band" data-scene="train"><canvas aria-hidden="true"></canvas></div>
 <div class="rq">
   <nav class="rq-crumbs" aria-label="Research areas">
-    <a href="{{ '/' | relative_url }}">← Home</a>
+    <a href="{{ '/research/' | relative_url }}">← Research</a>
     <span class="rq-switch">
-      <a href="{{ '/questions/behavior/' | relative_url }}">01 · Behavior</a>
-      <a href="{{ '/questions/cognition/' | relative_url }}">02 · Cognition</a>
-      <a href="{{ '/technical/' | relative_url }}" aria-current="page">03 · Machine Intelligence</a>
+      <a href="{{ '/research/behavior/' | relative_url }}">01 · Behavior</a>
+      <a href="{{ '/research/cognition/' | relative_url }}">02 · Cognition</a>
+      <a href="{{ '/research/machine-intelligence/' | relative_url }}" aria-current="page">03 · Machine Intelligence</a>
     </span>
   </nav>
   <p class="rq-kicker">Research area 03</p>
@@ -28,6 +28,54 @@ nav: false
     generate novel concepts and support continual learning. Everything you find on this page is more or less aligned
     with this goal. Cheers.
   </p>
+  <h2>Ongoing research</h2>
+  <div class="rq-projects">
+    <details class="rq-proj" open>
+      <summary>
+        <span class="rq-proj-tag">Ongoing · Continual learning</span>
+        <span class="rq-proj-title">Rehearsing the Future: Forecasting Forgetting Before the Next Update to Decide What to Keep</span>
+        <span class="rq-proj-authors"><b>Emmanuel Adeloju</b>, Anonymous</span>
+        <span class="rq-proj-sub">Can a model predict, at the moment it writes to memory, which of its knowledge the next, still unknown training update will erase?</span>
+        <span class="rq-proj-more" aria-hidden="true"><span class="rq-more-open">Read more</span><span class="rq-more-close">Show less</span></span>
+      </summary>
+      <div class="rq-proj-body">
+        <p>
+          A learner with a small memory must decide what to store before it knows what it will learn next, so it helps to
+          know which of its new knowledge the next update will erase. I propose <i>rehearsed future selves</i>: at write
+          time the model makes a few temporary copies of itself, trains each briefly on material it has already seen, and
+          records which newly learnt facts the copies get wrong; unlike prior forecasts of forgetting, it observes nothing
+          of the coming update. I test it on streams of LAMA T-REx facts with small transformers trained from scratch
+          (7.4M and 17.0M parameters) and pretrained Pythia-70M, with every analysis frozen before fresh seeds were run.
+        </p>
+        <h4>Key results</h4>
+        <ul class="rq-bullets">
+          <li>Raises the AUC for forecasting forgetting from <b>0.823</b> (model confidence) to <b>0.867</b>, better on all 10 pre-registered fresh seeds; on pretrained Pythia-70M from <b>0.676</b> to <b>0.816</b> on all 3 seeds.</li>
+          <li>Beats controls matched for compute, weight movement and use of training history, and a first-order gradient-interference estimate, which places the signal in interference that builds up over many training steps.</li>
+          <li>Cheap and robust: one copy at about a third of a stage's training keeps most of the gain, rehearsing on a stored 20% of past facts without their text keeps over half, and the forecast holds three stages ahead.</li>
+          <li>Reported honestly: as a rule for choosing a replay buffer it beats random choice widely but confidence only slightly, so in these streams better forecasts did not translate into much better retention.</li>
+        </ul>
+        <div class="rq-figs">
+          <figure>
+            <a href="{{ '/assets/img/technical/rehearsal-fig2a.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open panel a full size"><img src="{{ '/assets/img/technical/rehearsal-fig2a.svg' | relative_url }}" alt="Bar chart of AUC for forecasting forgetting: confidence 0.823, fact types 0.827, weight noise 0.825, past weight moves 0.823, practice with the same compute 0.839, rehearsal 0.867." loading="lazy"></a>
+            <figcaption><b>(a)</b> AUC among facts correct at write time, with 95% CIs.</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/img/technical/rehearsal-fig2b.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open panel b full size"><img src="{{ '/assets/img/technical/rehearsal-fig2b.svg' | relative_url }}" alt="Line chart of the share of forgetting caught at memory budgets of 10, 20 and 40 percent of correct facts; rehearsal is highest at every budget, then practice, then confidence." loading="lazy"></a>
+            <figcaption><b>(b)</b> Share of the catchable forgetting caught when storing the top 10, 20 or 40% of correct facts; bands are 95% CIs over seeds.</figcaption>
+          </figure>
+          <figure>
+            <a href="{{ '/assets/img/technical/rehearsal-fig2c.svg' | relative_url }}" target="_blank" rel="noopener" aria-label="Open panel c full size"><img src="{{ '/assets/img/technical/rehearsal-fig2c.svg' | relative_url }}" alt="Scatter plot of per-seed AUC with confidence alone against confidence plus practice or rehearsal; all rehearsal points lie above the diagonal and above practice." loading="lazy"></a>
+            <figcaption><b>(c)</b> Per-seed AUC of confidence alone against confidence plus practice or rehearsal.</figcaption>
+          </figure>
+        </div>
+        <p class="rq-figcap">Figure 2. Main result (standard stream, 10 fresh seeds). Click a panel to open it full size.</p>
+        <p class="rq-methods"><b>Methods:</b> transformers trained from scratch (7.4M and 17.0M parameters), Pythia-70M, LAMA T-REx fact streams, logistic forecasting on past transitions only, paired bootstrap confidence intervals, pre-registered evaluation on fresh seeds</p>
+        <span class="tp-tags"><span>continual learning</span><span>catastrophic forgetting</span><span>memory and replay</span><span>language models</span></span>
+      </div>
+    </details>
+  </div>
+
+  <h2>Technical projects</h2>
   {% for group in site.data.technical_projects %}
   {% assign n = group.projects | size %}
   <details class="tp-group" id="{{ group.id }}">
@@ -98,8 +146,8 @@ nav: false
   </details>
   {% endfor %}
   <div class="rq-next">
-    <a href="{{ '/questions/cognition/' | relative_url }}">← Previous: Cognition</a>
-    <a href="{{ '/' | relative_url }}">Back to home →</a>
+    <a href="{{ '/research/cognition/' | relative_url }}">← Previous: Cognition</a>
+    <a href="{{ '/research/' | relative_url }}">Back to research →</a>
   </div>
 </div>
 <script src="{{ '/assets/js/guiding-stages.js' | relative_url }}"></script>
