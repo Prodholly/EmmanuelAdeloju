@@ -11,17 +11,10 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "research",
-          description: "Human-AI interaction, data science education, and the risks of generative AI for young people.",
+          description: "The throughline of my research is how we build scientific knowledge. I study it in three ways.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/EmmanuelAdeloju/research/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "A list of my publications, conference presentations, talks, and other scholarly works.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/EmmanuelAdeloju/publications/";
           },
         },{id: "nav-projects",
           title: "Projects",
