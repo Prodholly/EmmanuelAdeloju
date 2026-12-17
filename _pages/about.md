@@ -56,7 +56,7 @@ latest_posts:
   }
 </style>
 
-<p class="hp-snapshot">I study people + AI + data, during sensemaking.</p>
+<p class="hp-snapshot">Research Scientist | Human–AI Interaction</p>
 
 I am a fourth-year PhD candidate (All But Dissertation) in Learning, Literacies, and Technologies at Arizona State University, co-advised by [Michelle Jordan](https://search.asu.edu/profile/1623910){:target="_blank" rel="noopener"} and [Punya Mishra](https://punyamishra.com/){:target="_blank" rel="noopener"}.
 
