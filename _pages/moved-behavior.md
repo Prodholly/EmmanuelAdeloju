@@ -1,9 +1,9 @@
 ---
 layout: default
 permalink: /questions/behavior/
-redirect: /research/behavior/
+redirect: /research/human-ai/
 nav: false
 sitemap: false
 ---
 
-This page has moved to [/research/behavior/]({{ '/research/behavior/' | relative_url }}).
+This page has moved to [/research/human-ai/]({{ '/research/human-ai/' | relative_url }}).
