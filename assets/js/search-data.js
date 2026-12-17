@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-research",
           title: "research",
-          description: "The throughline of my research is how we build scientific knowledge. I study it in three ways.",
+          description: "The throughline of my research is how we build scientific knowledge. I study it in two ways.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/EmmanuelAdeloju/research/";
